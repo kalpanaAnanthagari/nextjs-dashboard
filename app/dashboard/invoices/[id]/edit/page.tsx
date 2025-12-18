@@ -1,7 +1,8 @@
 import Form from "@/app/ui/invoices/edit-form";
 import Breadcrumbs from "@/app/ui/invoices/breadcrumbs";
 import { fetchInvoiceById, fetchCustomers } from "@/app/lib/data";
-import Metadata from "next";
+import type { Metadata } from "next";
+
 
 export const metadata: Metadata = {
     title: 'Edit page',
